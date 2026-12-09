@@ -382,7 +382,26 @@ body {
   }
 }
 
+@media print {
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
 
+    body {
+        background-color: #f8f7f2 !important;
+    }
+
+    .summary-header {
+        background-color: #450d1c !important;
+        color: white !important;
+    }
+
+    .print-button {
+        background-color: #450d1c !important;
+        color: #c5d64b !important;
+    }
+}
 
   .site-header {
     display: none;
