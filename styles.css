@@ -382,11 +382,7 @@ body {
   }
 }
 
-@media print {
-  body {
-    background: #ffffff;
-    padding: 0;
-  }
+
 
   .site-header {
     display: none;
